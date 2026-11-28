@@ -235,7 +235,7 @@
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 2079,
+          "result_view": 2080,
           "result_click": 553,
           "result_success": 1016,
           "result_fail": 923
@@ -245,40 +245,50 @@
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 610,
+          "result_view": 612,
           "result_click": 220,
           "result_success": 281,
-          "result_fail": 296
+          "result_fail": 298
         },
         {
           "date": "2026-11-25",
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 364,
+          "result_view": 366,
           "result_click": 106,
-          "result_success": 167,
-          "result_fail": 166
+          "result_success": 168,
+          "result_fail": 167
         },
         {
           "date": "2026-11-26",
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 298,
+          "result_view": 300,
           "result_click": 82,
           "result_success": 139,
-          "result_fail": 128
+          "result_fail": 129
         },
         {
           "date": "2026-11-27",
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 212,
-          "result_click": 69,
-          "result_success": 109,
-          "result_fail": 83
+          "result_view": 225,
+          "result_click": 71,
+          "result_success": 115,
+          "result_fail": 89
+        },
+        {
+          "date": "2026-11-28",
+          "view": 0,
+          "predict_done": 0,
+          "change_done": 0,
+          "result_view": 335,
+          "result_click": 86,
+          "result_success": 154,
+          "result_fail": 149
         }
       ]
     }
@@ -292,7 +302,7 @@
   ],
   "insights": {
     "_comment": "Mixpanel project 1452453 · 모두 unique(변동 매트릭스만 변경 건수). 일별(runs.daily)=그날 기준 D0. 누적(insights)=11/02~11/18 참여 코호트, 17일 전환 윈도우(D17). 매일 08:00 클라우드 루틴이 갱신.",
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-28",
     "cohortFrom": "2026-11-02",
     "funnels": [
       {
@@ -357,37 +367,37 @@
           {
             "label": "결과 화면 진입",
             "event": "PM_credit_result_before_view",
-            "n": 3805
+            "n": 4125
           },
           {
             "label": "결과 확인 클릭",
             "event": "PM_credit_result_before_clickCTA",
-            "n": 3249
+            "n": 3502
           },
           {
             "label": "결과 확인",
             "event": "PM_credit_result_after_view",
-            "n": 3241
+            "n": 3495
           },
           {
             "label": "포인트 받기 화면",
             "event": "PM_credit_result_point_view",
-            "n": 3021
+            "n": 3248
           },
           {
             "label": "포인트 받기 클릭",
             "event": "PM_credit_result_point_clickCTA",
-            "n": 2938
+            "n": 3159
           },
           {
             "label": "한도조회 유도 진입",
             "event": "PM_credit_la_view",
-            "n": 2933
+            "n": 3152
           },
           {
             "label": "한도조회 CTA 클릭",
             "event": "PM_credit_la_clickCTA",
-            "n": 952
+            "n": 1010
           }
         ]
       }
@@ -439,8 +449,8 @@
             "ci": 68
           },
           "reach": {
-            "cra": 1282,
-            "ci": 3352
+            "cra": 1292,
+            "ci": 3380
           }
         },
         "keep": {
@@ -450,8 +460,8 @@
             "ci": 40
           },
           "reach": {
-            "cra": 907,
-            "ci": 3266
+            "cra": 913,
+            "ci": 3297
           }
         },
         "down": {
@@ -462,7 +472,7 @@
           },
           "reach": {
             "cra": 122,
-            "ci": 455
+            "ci": 456
           }
         }
       },
@@ -526,7 +536,7 @@
         },
         {
           "d": 6,
-          "revisit": 0.41,
+          "revisit": 0.42,
           "engaged": 0.15
         },
         {
@@ -556,7 +566,7 @@
         },
         {
           "d": 12,
-          "revisit": 0.38,
+          "revisit": 0.37,
           "engaged": 0.09
         },
         {
@@ -573,18 +583,18 @@
       "horizon": 14
     },
     "summary": [
-      "11/27 결과 확인 212명, 한도조회 CTA 69명으로 전날(298명·82명)보다 줄었어요. 첫날 2,079명 이후 매일 줄어드는 흐름이에요.",
-      "결과 조회율은 참여자 16,708명 중 3,241명(19.4%)이에요. 미조회 약 1만 3천 명이 남아 있어 결과 확인 리마인드 여지가 커요.",
-      "결과 확인 → 한도조회 CTA 클릭 전환은 29.4%(952명)이고, 가장 큰 이탈은 한도조회 유도 화면 → CTA 클릭 단계(2,933 → 952)예요.",
-      "정답 1,577명 · 오답 1,529명으로 정답률 50.8%예요. 스페셜 30,000P 당첨은 3명이에요."
+      "11/28 결과 확인 335명, 한도조회 CTA 86명으로 전날(225명·71명)보다 늘었어요. 주말 효과로 보여요.",
+      "결과 조회율은 참여자 16,708명 중 3,495명(20.9%)이에요. 미조회 약 1만 3천 명이 남아 있어 리마인드 여지가 커요.",
+      "결과 확인 → 한도조회 CTA 클릭 전환은 28.9%(1,010명)이고, 가장 큰 이탈은 한도조회 유도 화면 → CTA 클릭(3,152 → 1,010)이에요.",
+      "정답 1,703명 · 오답 1,667명으로 정답률 50.5%예요. 스페셜 30,000P 당첨은 3명이에요."
     ],
-    "summaryAsOf": "2026-11-27",
+    "summaryAsOf": "2026-11-28",
     "resultType": {
       "event": "PM_credit_result_point_view",
       "property": "result_type",
       "from": "2026-11-23",
-      "success": 1574,
-      "fail": 1529,
+      "success": 1700,
+      "fail": 1667,
       "special": 3,
       "_note": "누적 unique. 정답=success+special(스페셜 30,000P 당첨도 정답)"
     }
