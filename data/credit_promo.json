@@ -17,7 +17,7 @@
     {
       "label": "전체",
       "start": "2026-11-02",
-      "end": "2026-11-28",
+      "end": "2026-11-29",
       "granularity": "daily",
       "daily": [
         {
@@ -265,8 +265,8 @@
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 300,
-          "result_click": 82,
+          "result_view": 301,
+          "result_click": 83,
           "result_success": 139,
           "result_fail": 129
         },
@@ -276,8 +276,8 @@
           "predict_done": 0,
           "change_done": 0,
           "result_view": 225,
-          "result_click": 71,
-          "result_success": 115,
+          "result_click": 72,
+          "result_success": 116,
           "result_fail": 89
         },
         {
@@ -285,10 +285,20 @@
           "view": 0,
           "predict_done": 0,
           "change_done": 0,
-          "result_view": 335,
-          "result_click": 86,
-          "result_success": 154,
-          "result_fail": 149
+          "result_view": 352,
+          "result_click": 91,
+          "result_success": 166,
+          "result_fail": 158
+        },
+        {
+          "date": "2026-11-29",
+          "view": 0,
+          "predict_done": 0,
+          "change_done": 0,
+          "result_view": 238,
+          "result_click": 72,
+          "result_success": 107,
+          "result_fail": 109
         }
       ]
     }
@@ -302,7 +312,7 @@
   ],
   "insights": {
     "_comment": "Mixpanel project 1452453 · 모두 unique(변동 매트릭스만 변경 건수). 일별(runs.daily)=그날 기준 D0. 누적(insights)=11/02~11/18 참여 코호트, 17일 전환 윈도우(D17). 매일 08:00 클라우드 루틴이 갱신.",
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "cohortFrom": "2026-11-02",
     "funnels": [
       {
@@ -367,37 +377,37 @@
           {
             "label": "결과 화면 진입",
             "event": "PM_credit_result_before_view",
-            "n": 4125
+            "n": 4364
           },
           {
             "label": "결과 확인 클릭",
             "event": "PM_credit_result_before_clickCTA",
-            "n": 3502
+            "n": 3695
           },
           {
             "label": "결과 확인",
             "event": "PM_credit_result_after_view",
-            "n": 3495
+            "n": 3686
           },
           {
             "label": "포인트 받기 화면",
             "event": "PM_credit_result_point_view",
-            "n": 3248
+            "n": 3428
           },
           {
             "label": "포인트 받기 클릭",
             "event": "PM_credit_result_point_clickCTA",
-            "n": 3159
+            "n": 3338
           },
           {
             "label": "한도조회 유도 진입",
             "event": "PM_credit_la_view",
-            "n": 3152
+            "n": 3329
           },
           {
             "label": "한도조회 CTA 클릭",
             "event": "PM_credit_la_clickCTA",
-            "n": 1010
+            "n": 1068
           }
         ]
       }
@@ -556,7 +566,7 @@
         },
         {
           "d": 10,
-          "revisit": 0.32,
+          "revisit": 0.31,
           "engaged": 0.07
         },
         {
@@ -583,18 +593,18 @@
       "horizon": 14
     },
     "summary": [
-      "11/28 결과 확인 335명, 한도조회 CTA 86명으로 전날(225명·71명)보다 늘었어요. 주말 효과로 보여요.",
-      "결과 조회율은 참여자 16,708명 중 3,495명(20.9%)이에요. 미조회 약 1만 3천 명이 남아 있어 리마인드 여지가 커요.",
-      "결과 확인 → 한도조회 CTA 클릭 전환은 28.9%(1,010명)이고, 가장 큰 이탈은 한도조회 유도 화면 → CTA 클릭(3,152 → 1,010)이에요.",
-      "정답 1,703명 · 오답 1,667명으로 정답률 50.5%예요. 스페셜 30,000P 당첨은 3명이에요."
+      "11/29 결과 확인 238명, 한도조회 CTA 72명으로 전날(352명·91명)보다 줄었어요. 일요일이라 유입이 가라앉은 것으로 보여요.",
+      "결과 조회율은 참여자 16,708명 중 3,686명(22.1%)이에요. 미조회 약 1만 3천 명이 남아 있어 리마인드 여지가 커요.",
+      "결과 확인 → 한도조회 CTA 클릭 전환은 29.0%(1,068명)이고, 가장 큰 이탈은 한도조회 유도 화면 → CTA 클릭(3,329 → 1,068)이에요.",
+      "정답 1,799명 · 오답 1,770명으로 정답률 50.4%예요. 스페셜 30,000P 당첨은 3명이에요."
     ],
-    "summaryAsOf": "2026-11-28",
+    "summaryAsOf": "2026-11-29",
     "resultType": {
       "event": "PM_credit_result_point_view",
       "property": "result_type",
       "from": "2026-11-23",
-      "success": 1700,
-      "fail": 1667,
+      "success": 1796,
+      "fail": 1770,
       "special": 3,
       "_note": "누적 unique. 정답=success+special(스페셜 30,000P 당첨도 정답)"
     }
