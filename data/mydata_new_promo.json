@@ -36,11 +36,11 @@
         {
           "date": "2026-11-24",
           "introView": 77,
-          "contributedMau": 5,
+          "contributedMau": 4,
           "connectDone": 5,
           "unconnOpen": 7809,
           "firstConnect": 312,
-          "pointCost": 10000,
+          "pointCost": 8000,
           "sendCost": 0,
           "ctaClick": 17,
           "pointTabVisit": 2,
@@ -62,11 +62,11 @@
         {
           "date": "2026-11-26",
           "introView": 38,
-          "contributedMau": 10,
+          "contributedMau": 9,
           "connectDone": 10,
           "unconnOpen": 6655,
           "firstConnect": 276,
-          "pointCost": 20000,
+          "pointCost": 18000,
           "sendCost": 0,
           "ctaClick": 11,
           "pointTabVisit": 7,
@@ -110,6 +110,19 @@
           "pointTabVisit": 4,
           "pointUse": 2,
           "sendCost": 0
+        },
+        {
+          "date": "2026-11-30",
+          "introView": 243,
+          "contributedMau": 20,
+          "connectDone": 20,
+          "unconnOpen": 7574,
+          "firstConnect": 387,
+          "pointCost": 40000,
+          "sendCost": 0,
+          "ctaClick": 50,
+          "pointTabVisit": 11,
+          "pointUse": 3
         }
       ]
     }
@@ -188,9 +201,9 @@
   "kpiFootnote": "포인트 지급·미연동 앱오픈→연동 CVR은 Databricks 실제 DB 값이고, 진입·CTA·연동 완료·아래 인사이트는 Mixpanel 이벤트 기준이에요. 미연동 앱오픈→연동 CVR은 프로모션 경유 여부와 무관한 전체 최초 연동 기준이에요.",
   "insights": {
     "_comment": "신규 연동 프로모션 인사이트. asOf까지 누적 스냅샷, 기간 필터 미적용. 매일 갱신.",
-    "asOf": "2026-11-29",
+    "asOf": "2026-11-30",
     "cohortFrom": "2026-11-23",
-    "funnelCap": "유니크 · 11/23~29 누적 코호트 · '진입 → 연동 완료'는 1일 창, '지급 → 포인트 사용'은 지급자의 지급 이후 누적(내 포인트 클릭은 Mixpanel 연동 완료자 기준)",
+    "funnelCap": "유니크 · 11/23~30 누적 코호트 · '진입 → 연동 완료'는 1일 창, '지급 → 포인트 사용'은 지급자의 지급 이후 누적(내 포인트 클릭은 Mixpanel 연동 완료자 기준)",
     "funnels": [
       {
         "key": "main",
@@ -200,27 +213,27 @@
           {
             "label": "프로모션 페이지 진입",
             "event": "PM_2611mydata_intro_view",
-            "n": 576
+            "n": 773
           },
           {
             "label": "CTA 클릭",
             "event": "PM_2611mydata_intro_clickCTA",
-            "n": 118
+            "n": 165
           },
           {
             "label": "마이데이터 인트로",
             "event": "PM_2611mydata_mydata_intro_view",
-            "n": 118
+            "n": 165
           },
           {
             "label": "로딩 진입",
             "event": "PM_2611mydata_loading_view",
-            "n": 59
+            "n": 77
           },
           {
             "label": "연동 완료",
             "event": "PM_2611mydata_complete",
-            "n": 57
+            "n": 75
           }
         ]
       },
@@ -230,48 +243,48 @@
         "window": "지급 후 누적",
         "steps": [
           {
-            "label": "포인트 지급 (11/23~29)",
+            "label": "포인트 지급 (11/23~30)",
             "event": "pcs NOVEVT_MYDATA 적립 · Databricks",
-            "n": 60
+            "n": 78
           },
           {
             "label": "포인트탭 이동",
             "event": "지급 후 RW_main_view · Databricks",
-            "n": 41
+            "n": 52
           },
           {
             "label": "내 포인트 클릭",
             "event": "RW_main_click_mypoint · Mixpanel",
-            "n": 26
+            "n": 32
           },
           {
             "label": "포인트 사용",
             "event": "지급 후 포인트 차감 · Databricks",
-            "n": 13
+            "n": 16
           }
         ]
       }
     ],
     "channels": {
-      "cap": "배너 = 노출 → 클릭 (Mixpanel, 일별 unique 합산) · 다이나믹배너 = 포인트탭 슬롯 promotion_key CH2611_MD_NEW_CONNECT (11/25 노출 시작) · 푸시 = D0 오픈 → D0 마데 연동 (Databricks, 시트 2611MD_CRM) · 11/23~29 누적",
+      "cap": "배너 = 노출 → 클릭 (Mixpanel, 일별 unique 합산) · 다이나믹배너 = 포인트탭 슬롯 promotion_key CH2611_MD_NEW_CONNECT (11/25 노출 시작) · 푸시 = D0 오픈 → D0 마데 연동 (Databricks, 시트 2611MD_CRM) · 11/23~30 누적",
       "rows": [
         {
           "label": "홈 배너 367 (미연동자)",
-          "base": 7466,
-          "n": 206,
+          "base": 8311,
+          "n": 240,
           "def": "노출 → 클릭"
         },
         {
           "label": "홈 배너 368 (7일 약정자)",
-          "base": 83,
-          "n": 6,
+          "base": 94,
+          "n": 7,
           "def": "노출 → 클릭"
         },
         {
           "label": "포인트탭 다이나믹배너 (미연동자)",
-          "base": 510,
-          "n": 45,
-          "def": "노출 → 클릭 · 클릭 45 중 연동 완료 14 (11/25~29)"
+          "base": 700,
+          "n": 56,
+          "def": "노출 → 클릭 · 클릭 56 중 연동 완료 20 (11/25~30)"
         },
         {
           "label": "푸시 8771 (11/23 일회성)",
@@ -286,10 +299,16 @@
           "def": "D0 오픈 → D0 마데 연동 · 발송 97,088"
         },
         {
+          "label": "푸시 8787 (11/30 일회성)",
+          "base": 369,
+          "n": 13,
+          "def": "D0 오픈 → D0 마데 연동 · 발송 128,050"
+        },
+        {
           "label": "푸시 8773 (인트로 이탈)",
-          "base": 7,
+          "base": 9,
           "n": 0,
-          "def": "D0 오픈 → D0 마데 연동 · 발송 45"
+          "def": "D0 오픈 → D0 마데 연동 · 발송 73"
         },
         {
           "label": "푸시 8774 (상환캘린더)",
@@ -306,11 +325,11 @@
       ]
     },
     "crossPromo": {
-      "base": 59,
+      "base": 79,
       "joined": 16,
       "fromLabel": "신규 연동 완료",
       "toLabel": "코스피 예측 완료",
-      "cap": "11/23~29 연동 완료(PM_2611mydata_complete) 유저 기준 · 이후 코스피 예측 완료(PM_2611kospi_result_wait_view)까지 14일 창 · Mixpanel"
+      "cap": "11/23~30 연동 완료(PM_2611mydata_complete) 유저 기준 · 이후 코스피 예측 완료(PM_2611kospi_result_wait_view)까지 14일 창 · Mixpanel · 코스피 예측 참여는 11/27 마감"
     },
     "retention": {
       "cohort": 21,
@@ -341,35 +360,40 @@
         {
           "d": 1,
           "revisit": 0.2857,
-          "control": 0.2323
+          "control": 0.2329
         },
         {
           "d": 2,
           "revisit": 0.1905,
-          "control": 0.1615
+          "control": 0.1637
         },
         {
           "d": 3,
           "revisit": 0.2857,
-          "control": 0.1411
+          "control": 0.1433
         },
         {
           "d": 4,
           "revisit": 0.1429,
-          "control": 0.0958
+          "control": 0.0975
         },
         {
           "d": 5,
           "revisit": 0.0952,
-          "control": 0.0606
+          "control": 0.064
         },
         {
           "d": 6,
-          "revisit": 0.1905,
-          "control": 0.064
+          "revisit": 0.2381,
+          "control": 0.111
+        },
+        {
+          "d": 7,
+          "revisit": 0.2381,
+          "control": 0.1394
         }
       ],
-      "take": "11/23 지급자 재방문 D+1 28.6% vs 대조군 23.2% · D+3 28.6% vs 14.1% · D+6 19.0% vs 6.4%. 지급자 21명이라 하루 1~2명에도 비율이 크게 움직여요."
+      "take": "11/23 지급자 재방문 D+1 28.6% vs 대조군 23.3% · D+3 28.6% vs 14.3% · D+7 23.8% vs 13.9%. 지급자 21명이라 하루 1~2명에도 비율이 크게 움직여요."
     }
   }
 }
