@@ -12,7 +12,7 @@
     "pointCost",
     "sendCost"
   ],
-  "periodNote": "프로모션 운영 12/14~12/23(영업일 8일), 예측 대상일 12/15~12/24, 리텐션 전용 회차(신규 연동 프로모션 없음). 참여(contributedMau)는 Databricks 예측 완료 값(시트 2612KPI D열) 입력 전까지 Mixpanel PM_2612kospi_result_wait_view로 임시 표기. 포인트는 예측 대상일 장 마감 후 정산되어 pointCost는 지급일 기준(예상 비용 1,235,700원). 이벤트 로그 PM_2612kospi_*. 출처: 구글시트 2612KPI·2612CRM + Mixpanel 보드 (2612) id=11704051",
+  "periodNote": "프로모션 운영 12/14~12/23(영업일 8일), 예측 대상일 12/15~12/24, 리텐션 전용 회차(신규 연동 프로모션 없음). 참여(contributedMau)는 Databricks 예측 완료 실제 DB 값(시트 2612KPI D열) 기준. 포인트는 예측 대상일 장 마감 후 정산되어 pointCost는 지급일 기준(예상 비용 1,235,700원). 이벤트 로그 PM_2612kospi_*. 출처: 구글시트 2612KPI·2612CRM + Mixpanel 보드 (2612) id=11704051",
   "links": [
     {
       "label": "Mixpanel 대시보드",
@@ -48,11 +48,11 @@
       "src": "Mixpanel · PM_2612kospi_intro_view"
     },
     "contributedMau": {
-      "label": "프로모션 참여 (예측 완료)",
-      "src": "Mixpanel 임시 · Databricks 값 입력 시 교체"
+      "label": "프로모션 참여 (DB 실제 참여)",
+      "src": "Databricks · 예측 완료 실제 DB"
     },
     "cvr:인트로→참여 CVR": {
-      "src": "참여 ÷ Mixpanel 인트로 조회"
+      "src": "DB 참여 ÷ Mixpanel 인트로 조회"
     },
     "cvr:인트로→연동 CVR": {
       "num": "mpIntroConnect",
@@ -73,7 +73,7 @@
       "src": "Mixpanel · predict_clickCTA(N) → MD_loading_view"
     }
   },
-  "kpiFootnote": "프로모션 참여는 Databricks 값 입력 전까지 Mixpanel 예측 완료(result_wait_view) 기준 임시값이에요. 인트로 조회·인트로→연동 CVR·퍼널은 Mixpanel 이벤트 기준이에요.",
+  "kpiFootnote": "프로모션 참여·일평균 참여는 Databricks 실제 DB 값(예측 완료)이고, 인트로 조회·인트로→연동 CVR·퍼널은 Mixpanel 이벤트 기준이에요.",
   "insights": {
     "_comment": "Mixpanel project 1452453. PM_2612kospi_* 기준.",
     "asOf": "2026-12-14",
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-14",
           "introView": 1229,
-          "contributedMau": 857,
+          "contributedMau": 899,
           "connectDone": 1726,
           "unconnClick": 88,
           "unconnConnect": 6,

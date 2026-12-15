@@ -4,7 +4,7 @@
   "emoji": "📈",
   "name": "코스피 예측 프로모션 (11월 · 유저 리텐션)",
   "owner": "은영",
-  "status": "live",
+  "status": "done",
   "periodNote": "프로모션 운영 11/16~11/27(영업일 10일), 예측 대상일 11/17~11/30, 리텐션 전용 회차. 참여(contributedMau)는 Databricks 예측 완료(실제 DB, 시트 2611KPI D열) 기준. 포인트는 예측 대상일 장 마감 후 정산되어 pointCost는 지급일 기준. 이벤트 로그는 11/16 앱 업데이트 중 PM_2610kospi_* → PM_2611kospi_*로 바뀌어 11/16은 두 이름 합산, 11/17부터 PM_2611kospi_*. 출처: 구글시트 2611KPI·2611CRM + Mixpanel 보드 (2611) id=11651079",
   "metricKeys": [
     "introView",
