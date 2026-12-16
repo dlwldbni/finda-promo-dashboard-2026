@@ -16,6 +16,7 @@
   ],
   "app": [
     "car_promo",
-    "credit_promo"
+    "credit_promo",
+    "yearend_promo"
   ]
 }

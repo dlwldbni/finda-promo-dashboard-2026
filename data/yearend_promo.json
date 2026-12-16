@@ -1,0 +1,37 @@
+{
+  "id": "yearend_promo",
+  "line": "app",
+  "emoji": "🏆",
+  "name": "2026 연말결산 프로모션",
+  "owner": "지윤",
+  "status": "live",
+  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준 수기 집계 · 기여 유저 리텐션(contributedActive)은 월말 코호트 확정 후 입력 예정",
+  "links": [{"label": "Mixpanel 대시보드", "url": "https://mixpanel.com/project/1452453/view/1378435/app/boards#id=11708875"}],
+  "trendKey": "ticket",
+  "metricKeys": ["view", "ticket", "visit4_done", "share_click", "share_ticket"],
+  "runs": [{"label": "전체", "start": "2026-12-14", "end": "2026-12-27", "granularity": "daily", "daily": [
+    {"date": "2026-12-14", "view": 1390, "ticket": 654, "visit4_done": 493, "share_click": 149, "share_ticket": 18, "mydata_ticket": 0},
+    {"date": "2026-12-15", "view": 1711, "ticket": 716, "visit4_done": 519, "share_click": 172, "share_ticket": 13, "mydata_ticket": 1}
+  ]}],
+  "insights": {
+    "_comment": "Mixpanel project 1452453 · unique · 12/14~asOf 누적 · 전환 윈도우 1일",
+    "asOf": "2026-12-16",
+    "cohortFrom": "2026-12-14",
+    "funnelCap": "유니크 · 12/14~12/16 오전 누적, 1일 전환 윈도우 (Mixpanel) · 일별 수치는 응모권 원장 기준이라 Mixpanel과 다를 수 있음",
+    "funnels": [
+      {"key": "main", "title": "① 참여", "window": "누적 D1", "steps": [
+        {"label": "시상식 탭 조회", "event": "PM_26yearend_teaser_view", "n": 2889},
+        {"label": "럭키드로우 탭 조회", "event": "PM_26yearend_raffle_view", "n": 1588},
+        {"label": "미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 1112},
+        {"label": "응모권 지급", "event": "PM_26yearend_visit_reward", "n": 1012}]},
+      {"key": "share", "title": "② 친구 공유", "window": "누적 D1", "steps": [
+        {"label": "공유 바텀시트 조회", "event": "PM_26yearend_share_sheet_view", "n": 780},
+        {"label": "공유 수단 클릭", "event": "PM_26yearend_share_sheet_clickCTA", "n": 340}]},
+      {"key": "hidden", "title": "③ 히든 미션", "window": "누적 D1", "steps": [
+        {"label": "히든 미션 조회", "event": "PM_26yearend_raffle_hiddenmission_view", "n": 108},
+        {"label": "마데 미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 18},
+        {"label": "마데 인트로 조회", "event": "PM_26yearend_mydata_intro_view", "n": 18},
+        {"label": "마데 인트로 CTA", "event": "PM_26yearend_mydata_clickCTA", "n": 3}]}
+    ]
+  }
+}
