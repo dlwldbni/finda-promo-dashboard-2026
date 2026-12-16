@@ -139,7 +139,7 @@
       "start": "2026-12-14",
       "end": "2026-12-24",
       "granularity": "daily",
-      "introViewUnique": 1229,
+      "introViewUnique": 1616,
       "daily": [
         {
           "date": "2026-12-14",
@@ -151,6 +151,18 @@
           "mpIntro": 1229,
           "mpIntroConnect": 23,
           "pointCost": 0,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-15",
+          "introView": 1050,
+          "contributedMau": 968,
+          "connectDone": 1987,
+          "unconnClick": 25,
+          "unconnConnect": 1,
+          "mpIntro": 1050,
+          "mpIntroConnect": 13,
+          "pointCost": 73370,
           "sendCost": 0
         }
       ]
