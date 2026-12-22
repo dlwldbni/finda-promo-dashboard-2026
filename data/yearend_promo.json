@@ -15,23 +15,23 @@
   ]}],
   "insights": {
     "_comment": "Mixpanel project 1452453 · unique · 12/14~asOf 누적 · 전환 윈도우 1일",
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-22",
     "cohortFrom": "2026-12-14",
     "funnelCap": "유니크 · 12/14~12/16 오전 누적, 1일 전환 윈도우 (Mixpanel) · 일별 수치는 응모권 원장 기준이라 Mixpanel과 다를 수 있음",
     "funnels": [
       {"key": "main", "title": "① 참여", "window": "누적 D1", "steps": [
-        {"label": "시상식 탭 조회", "event": "PM_26yearend_teaser_view", "n": 2889},
-        {"label": "럭키드로우 탭 조회", "event": "PM_26yearend_raffle_view", "n": 1588},
-        {"label": "미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 1112},
-        {"label": "응모권 지급", "event": "PM_26yearend_visit_reward", "n": 1012}]},
+        {"label": "시상식 탭 조회", "event": "PM_26yearend_teaser_view", "n": 5184},
+        {"label": "럭키드로우 탭 조회", "event": "PM_26yearend_raffle_view", "n": 2700},
+        {"label": "미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 1742},
+        {"label": "응모권 지급", "event": "PM_26yearend_visit_reward", "n": 1630}]},
       {"key": "share", "title": "② 친구 공유", "window": "누적 D1", "steps": [
-        {"label": "공유 바텀시트 조회", "event": "PM_26yearend_share_sheet_view", "n": 780},
-        {"label": "공유 수단 클릭", "event": "PM_26yearend_share_sheet_clickCTA", "n": 340}]},
+        {"label": "공유 바텀시트 조회", "event": "PM_26yearend_share_sheet_view", "n": 1361},
+        {"label": "공유 수단 클릭", "event": "PM_26yearend_share_sheet_clickCTA", "n": 524}]},
       {"key": "hidden", "title": "③ 히든 미션", "window": "누적 D1", "steps": [
-        {"label": "히든 미션 조회", "event": "PM_26yearend_raffle_hiddenmission_view", "n": 108},
-        {"label": "마데 미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 18},
-        {"label": "마데 인트로 조회", "event": "PM_26yearend_mydata_intro_view", "n": 18},
-        {"label": "마데 인트로 CTA", "event": "PM_26yearend_mydata_clickCTA", "n": 3}]}
+        {"label": "히든 미션 조회", "event": "PM_26yearend_raffle_hiddenmission_view", "n": 297},
+        {"label": "마데 미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 39},
+        {"label": "마데 인트로 조회", "event": "PM_26yearend_mydata_intro_view", "n": 39},
+        {"label": "마데 인트로 CTA", "event": "PM_26yearend_mydata_clickCTA", "n": 14}]}
     ]
   }
 }
