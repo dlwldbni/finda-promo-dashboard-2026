@@ -76,7 +76,7 @@
   "kpiFootnote": "프로모션 참여·일평균 참여는 Databricks 실제 DB 값(예측 완료)이고, 인트로 조회·인트로→연동 CVR·퍼널은 Mixpanel 이벤트 기준이에요.",
   "insights": {
     "_comment": "Mixpanel project 1452453. PM_2612kospi_* 기준.",
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-21",
     "cohortFrom": "2026-12-14",
     "choices": [
       {
@@ -94,44 +94,44 @@
       {
         "key": "join",
         "title": "① 참여",
-        "window": "당일",
+        "window": "12/14~12/21",
         "steps": [
           {
             "label": "인트로 조회",
             "event": "PM_2612kospi_intro_view",
-            "n": 1229
+            "n": 3146
           },
           {
             "label": "예측 클릭",
             "event": "PM_2612kospi_predict_clickCTA",
-            "n": 944
+            "n": 2281
           },
           {
             "label": "예측 완료",
             "event": "PM_2612kospi_result_wait_view",
-            "n": 857
+            "n": 2058
           }
         ]
       },
       {
         "key": "connect",
         "title": "② 미연동 → 연동",
-        "window": "당일",
+        "window": "12/14~12/21",
         "steps": [
           {
             "label": "미연동 클릭",
             "event": "predict_clickCTA(N)",
-            "n": 88
+            "n": 232
           },
           {
             "label": "연동 완료",
             "event": "MD_loading_view",
-            "n": 6
+            "n": 15
           }
         ]
       }
     ],
-    "funnelCap": "유니크 · 12/14 하루 기준 · 일자별 추이는 아래 일자별 로그"
+    "funnelCap": "12/14~12/21 누적 · 참여는 기간 유니크 · 미연동→연동은 일별 당일 값 합산"
   },
   "runs": [
     {
@@ -139,7 +139,7 @@
       "start": "2026-12-14",
       "end": "2026-12-24",
       "granularity": "daily",
-      "introViewUnique": 1776,
+      "introViewUnique": 3146,
       "daily": [
         {
           "date": "2026-12-14",
@@ -175,6 +175,66 @@
           "mpIntro": 1001,
           "mpIntroConnect": 11,
           "pointCost": 105220,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-17",
+          "introView": 1059,
+          "contributedMau": 1007,
+          "connectDone": 1523,
+          "unconnClick": 21,
+          "unconnConnect": 2,
+          "mpIntro": 1059,
+          "mpIntroConnect": 17,
+          "pointCost": 112320,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-18",
+          "introView": 1369,
+          "contributedMau": 1155,
+          "connectDone": 1161,
+          "unconnClick": 10,
+          "unconnConnect": 1,
+          "mpIntro": 1369,
+          "mpIntroConnect": 13,
+          "pointCost": 78370,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-19",
+          "introView": 739,
+          "contributedMau": 276,
+          "connectDone": 570,
+          "unconnClick": 5,
+          "unconnConnect": 0,
+          "mpIntro": 739,
+          "mpIntroConnect": 4,
+          "pointCost": 0,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-20",
+          "introView": 474,
+          "contributedMau": 79,
+          "connectDone": 696,
+          "unconnClick": 5,
+          "unconnConnect": 0,
+          "mpIntro": 474,
+          "mpIntroConnect": 1,
+          "pointCost": 0,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-21",
+          "introView": 1629,
+          "contributedMau": 1392,
+          "connectDone": 1320,
+          "unconnClick": 63,
+          "unconnConnect": 2,
+          "mpIntro": 1629,
+          "mpIntroConnect": 12,
+          "pointCost": 150580,
           "sendCost": 0
         }
       ]
