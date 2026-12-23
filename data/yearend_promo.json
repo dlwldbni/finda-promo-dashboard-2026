@@ -5,19 +5,27 @@
   "name": "2026 연말결산 프로모션",
   "owner": "지윤",
   "status": "live",
-  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준 수기 집계 · 기여 유저 리텐션(contributedActive)은 월말 코호트 확정 후 입력 예정",
+  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준(Databricks 데일리 메일) · 기여 유저 리텐션(contributedActive)은 월말 코호트 확정 후 입력 예정",
   "links": [{"label": "Mixpanel 대시보드", "url": "https://mixpanel.com/project/1452453/view/1378435/app/boards#id=11708875"}],
   "trendKey": "ticket",
-  "metricKeys": ["view", "ticket", "visit4_done", "share_click", "share_ticket"],
+  "metricKeys": ["view", "ticket", "share_click", "share_ticket"],
+  "kpiFootnote": "누적 유니크(12/14~12/22, 원장): 페이지 조회 5,671명 · 응모권 수령 2,647명(8,771장) · 방문 4종 완료 1,902명(응모권 유저의 71.9%) · 공유 클릭 547명 · 친구공유 응모권 49명 · 마데 응모권 5명. 위 카드는 일별 유저 수의 합이라 여러 날 방문한 유저가 중복돼요.",
   "runs": [{"label": "전체", "start": "2026-12-14", "end": "2026-12-27", "granularity": "daily", "daily": [
-    {"date": "2026-12-14", "view": 1390, "ticket": 654, "visit4_done": 493, "share_click": 149, "share_ticket": 18, "mydata_ticket": 0},
-    {"date": "2026-12-15", "view": 1711, "ticket": 716, "visit4_done": 519, "share_click": 172, "share_ticket": 13, "mydata_ticket": 1}
+    {"date": "2026-12-14", "view": 1390, "ticket": 653, "visit4_done": 493, "share_click": 149, "share_ticket": 20, "mydata_ticket": 0},
+    {"date": "2026-12-15", "view": 1711, "ticket": 716, "visit4_done": 519, "share_click": 172, "share_ticket": 13, "mydata_ticket": 1},
+    {"date": "2026-12-16", "view": 1176, "ticket": 309, "share_click": 72, "share_ticket": 7, "mydata_ticket": 1},
+    {"date": "2026-12-17", "view": 934, "ticket": 195, "share_click": 53, "share_ticket": 3, "mydata_ticket": 1},
+    {"date": "2026-12-18", "view": 1270, "ticket": 231, "share_click": 46, "share_ticket": 2, "mydata_ticket": 1},
+    {"date": "2026-12-19", "view": 652, "ticket": 101, "share_click": 31, "share_ticket": 2, "mydata_ticket": 0},
+    {"date": "2026-12-20", "view": 612, "ticket": 103, "share_click": 30, "share_ticket": 2, "mydata_ticket": 1},
+    {"date": "2026-12-21", "view": 956, "ticket": 209, "share_click": 37, "share_ticket": 0, "mydata_ticket": 0},
+    {"date": "2026-12-22", "view": 1165, "ticket": 282, "share_click": 43, "share_ticket": 5, "mydata_ticket": 0}
   ]}],
   "insights": {
     "_comment": "Mixpanel project 1452453 · unique · 12/14~asOf 누적 · 전환 윈도우 1일",
     "asOf": "2026-12-22",
     "cohortFrom": "2026-12-14",
-    "funnelCap": "유니크 · 12/14~12/16 오전 누적, 1일 전환 윈도우 (Mixpanel) · 일별 수치는 응모권 원장 기준이라 Mixpanel과 다를 수 있음",
+    "funnelCap": "유니크 · 12/14~12/22 누적, 1일 전환 윈도우 (Mixpanel) · 일별 수치는 응모권 원장 기준이라 Mixpanel과 다를 수 있음",
     "funnels": [
       {"key": "main", "title": "① 참여", "window": "누적 D1", "steps": [
         {"label": "시상식 탭 조회", "event": "PM_26yearend_teaser_view", "n": 5184},
