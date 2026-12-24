@@ -4,7 +4,7 @@
   "emoji": "📈",
   "name": "코스피 예측 프로모션 (12월 · 유저 리텐션)",
   "owner": "은영",
-  "status": "live",
+  "status": "done",
   "metricKeys": [
     "introView",
     "contributedMau",
@@ -252,13 +252,18 @@
         {
           "date": "2026-12-23",
           "introView": 1778,
-          "contributedMau": 1063,
+          "contributedMau": 1443,
           "connectDone": 1165,
           "unconnClick": 94,
           "unconnConnect": 7,
           "mpIntro": 1778,
           "mpIntroConnect": 20,
           "pointCost": 131470,
+          "sendCost": 0
+        },
+        {
+          "date": "2026-12-24",
+          "pointCost": 141840,
           "sendCost": 0
         }
       ]
