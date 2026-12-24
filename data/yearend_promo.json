@@ -5,11 +5,11 @@
   "name": "2026 연말결산 프로모션",
   "owner": "지윤",
   "status": "live",
-  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준(Databricks 데일리 메일) · 참여 유저 리텐션 = 응모권 받은 리텐션 유저, 12/22 기준 잠정치(월말 확정)",
+  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준(Databricks 데일리 메일) · 참여 유저 리텐션 = 응모권 받은 리텐션 유저, 12/23 기준 잠정치(월말 확정)",
   "links": [{"label": "Mixpanel 대시보드", "url": "https://mixpanel.com/project/1452453/view/1378435/app/boards#id=11708875"}],
   "trendKey": "ticket",
   "metricKeys": ["contributedActive", "view", "ticket", "visit4_done", "share_click", "share_ticket"],
-  "kpiFootnote": "누적 유니크(12/14~12/22, 원장): 페이지 조회 5,671명 · 응모권 수령 2,647명(8,771장) · 방문 4종 완료 1,902명(응모권 유저의 71.9%) · 공유 클릭 547명 · 친구공유 응모권 49명 · 마데 응모권 5명. 위 카드는 일별 유저 수의 합이라 여러 날 방문한 유저가 중복돼요.",
+  "kpiFootnote": "누적 유니크(12/14~12/23, 원장): 페이지 조회 6,251명 · 응모권 수령 2,859명(9,265장) · 방문 4종 완료 1,982명(응모권 유저의 69.3%) · 공유 클릭 571명 · 친구공유 응모권 50명 · 마데 응모권 6명. 위 카드는 일별 유저 수의 합이라 여러 날 방문한 유저가 중복돼요.",
   "runs": [{"label": "전체", "start": "2026-12-14", "end": "2026-12-27", "granularity": "daily", "daily": [
     {"date": "2026-12-14", "view": 1390, "ticket": 653, "visit4_done": 492, "share_click": 149, "share_ticket": 20, "mydata_ticket": 0},
     {"date": "2026-12-15", "view": 1711, "ticket": 716, "visit4_done": 532, "share_click": 172, "share_ticket": 13, "mydata_ticket": 1},
@@ -19,27 +19,28 @@
     {"date": "2026-12-19", "view": 652, "ticket": 101, "visit4_done": 74, "share_click": 31, "share_ticket": 2, "mydata_ticket": 0},
     {"date": "2026-12-20", "view": 612, "ticket": 103, "visit4_done": 68, "share_click": 30, "share_ticket": 2, "mydata_ticket": 1},
     {"date": "2026-12-21", "view": 956, "ticket": 209, "visit4_done": 118, "share_click": 37, "share_ticket": 0, "mydata_ticket": 0},
-    {"date": "2026-12-22", "view": 1165, "ticket": 282, "visit4_done": 138, "share_click": 43, "share_ticket": 5, "mydata_ticket": 0, "contributedActive": 2508}
+    {"date": "2026-12-22", "view": 1165, "ticket": 282, "visit4_done": 138, "share_click": 43, "share_ticket": 5, "mydata_ticket": 0},
+    {"date": "2026-12-23", "view": 1023, "ticket": 221, "visit4_done": 82, "share_click": 33, "share_ticket": 1, "mydata_ticket": 1, "contributedActive": 2694}
   ]}],
   "insights": {
     "_comment": "Mixpanel project 1452453 · unique · 12/14~asOf 누적 · 전환 윈도우 1일",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "cohortFrom": "2026-12-14",
-    "funnelCap": "유니크 · 12/14~12/22 누적, 1일 전환 윈도우 (Mixpanel) · 일별 수치는 응모권 원장 기준이라 Mixpanel과 다를 수 있음",
+    "funnelCap": "유니크 · 12/14~12/23 누적, 1일 전환 윈도우 (Mixpanel) · 일별 수치는 응모권 원장 기준이라 Mixpanel과 다를 수 있음",
     "funnels": [
       {"key": "main", "title": "① 참여", "window": "누적 D1", "steps": [
-        {"label": "시상식 탭 조회", "event": "PM_26yearend_teaser_view", "n": 5184},
-        {"label": "럭키드로우 탭 조회", "event": "PM_26yearend_raffle_view", "n": 2700},
-        {"label": "미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 1742},
-        {"label": "응모권 지급", "event": "PM_26yearend_visit_reward", "n": 1630}]},
+        {"label": "시상식 탭 조회", "event": "PM_26yearend_teaser_view", "n": 5749},
+        {"label": "럭키드로우 탭 조회", "event": "PM_26yearend_raffle_view", "n": 2941},
+        {"label": "미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 1867},
+        {"label": "응모권 지급", "event": "PM_26yearend_visit_reward", "n": 1754}]},
       {"key": "share", "title": "② 친구 공유", "window": "누적 D1", "steps": [
-        {"label": "공유 바텀시트 조회", "event": "PM_26yearend_share_sheet_view", "n": 1361},
-        {"label": "공유 수단 클릭", "event": "PM_26yearend_share_sheet_clickCTA", "n": 524}]},
+        {"label": "공유 바텀시트 조회", "event": "PM_26yearend_share_sheet_view", "n": 1415},
+        {"label": "공유 수단 클릭", "event": "PM_26yearend_share_sheet_clickCTA", "n": 545}]},
       {"key": "hidden", "title": "③ 히든 미션", "window": "누적 D1", "steps": [
-        {"label": "히든 미션 조회", "event": "PM_26yearend_raffle_hiddenmission_view", "n": 297},
-        {"label": "마데 미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 39},
-        {"label": "마데 인트로 조회", "event": "PM_26yearend_mydata_intro_view", "n": 39},
-        {"label": "마데 인트로 CTA", "event": "PM_26yearend_mydata_clickCTA", "n": 14}]}
+        {"label": "히든 미션 조회", "event": "PM_26yearend_raffle_hiddenmission_view", "n": 321},
+        {"label": "마데 미션 클릭", "event": "PM_26yearend_raffle_mission_clickCTA", "n": 41},
+        {"label": "마데 인트로 조회", "event": "PM_26yearend_mydata_intro_view", "n": 41},
+        {"label": "마데 인트로 CTA", "event": "PM_26yearend_mydata_clickCTA", "n": 15}]}
     ]
   }
 }
