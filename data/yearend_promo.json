@@ -5,7 +5,7 @@
   "name": "2026 연말결산 프로모션",
   "owner": "지윤",
   "status": "live",
-  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준(Databricks 데일리 메일) · 참여 유저 리텐션 = 응모권 받은 리텐션 유저, 12/27 기준 잠정치(월말 확정)",
+  "periodNote": "응모 12/14~12/27 · 시상식 집계 ~12/23 · 수상 발표 12/28 · 추첨 12/29 · 당첨 발표 12/30 / 일별 = 응모권 원장 기준(Databricks 데일리 메일) · 참여 유저 리텐션 = 응모권 받은 리텐션 유저, 12/28 기준 잠정치(월말 확정)",
   "links": [{"label": "Mixpanel 대시보드", "url": "https://mixpanel.com/project/1452453/view/1378435/app/boards#id=11708875"}],
   "trendKey": "ticket",
   "metricKeys": ["contributedActive", "view", "ticket", "visit4_done", "share_click", "share_ticket"],
@@ -24,7 +24,7 @@
     {"date": "2026-12-24", "view": 2081, "ticket": 565, "visit4_done": 296, "share_click": 106, "share_ticket": 5, "mydata_ticket": 3},
     {"date": "2026-12-25", "view": 1012, "ticket": 212, "visit4_done": 118, "share_click": 50, "share_ticket": 4, "mydata_ticket": 0},
     {"date": "2026-12-26", "view": 638, "ticket": 106, "visit4_done": 47, "share_click": 28, "share_ticket": 1, "mydata_ticket": 0},
-    {"date": "2026-12-27", "view": 1833, "ticket": 514, "visit4_done": 296, "share_click": 106, "share_ticket": 3, "mydata_ticket": 2, "contributedActive": 3830}
+    {"date": "2026-12-27", "view": 1833, "ticket": 514, "visit4_done": 296, "share_click": 106, "share_ticket": 3, "mydata_ticket": 2, "contributedActive": 3860}
   ]}],
   "insights": {
     "_comment": "Mixpanel project 1452453 · unique · 12/14~asOf 누적 · 전환 윈도우 1일",
